@@ -1,9 +1,9 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 10
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
+- **Họ tên:** Võ Thị Thanh Thùy
+- **Lớp:** HCM-KS26-CNTT2
+- **Link repository:** 
 - **Hệ điều hành (Windows/macOS):**
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
 
